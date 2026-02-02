@@ -1,0 +1,16 @@
+{
+  "name": "ci-guardrails-dependency-gate",
+  "version": "0.1.2",
+  "private": true,
+  "description": "CI Guardrails - Dependency Gate handles dependency risk gating with dependency update and delivers risk score summary as annotated report.",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "package": "bash ./scripts/package.sh"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.2"
+  }
+}

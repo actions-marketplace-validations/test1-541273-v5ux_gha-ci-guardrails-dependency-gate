@@ -1,0 +1,1 @@
+CI Guardrails - Dependency Gate handles dependency risk gating with dependency update and delivers risk score summary as annotated report.

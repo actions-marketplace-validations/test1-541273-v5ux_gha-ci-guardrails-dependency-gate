@@ -1,0 +1,14 @@
+name: CI Guardrails - Dependency Gate
+description: CI Guardrails - Dependency Gate handles dependency risk gating with dependency update and delivers risk score summary as annotated report.
+author: YourCompany
+branding:
+  icon: play
+  color: blue
+inputs:
+  message:
+    description: Optional message to print
+    required: false
+    default: Hello from CI Guardrails - Dependency Gate
+runs:
+  using: node20
+  main: dist/index.js

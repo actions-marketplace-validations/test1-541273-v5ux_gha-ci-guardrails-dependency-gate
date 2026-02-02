@@ -1,0 +1,104 @@
+{
+  "primaryKeywords": [
+    "github",
+    "actions",
+    "ci",
+    "policy",
+    "lint",
+    "checks",
+    "automation",
+    "devops",
+    "qa",
+    "guardrails"
+  ],
+  "secondaryKeywords": [
+    "risk-tool",
+    "compliance",
+    "gate-tool",
+    "as-tool",
+    "with-tool",
+    "analytics-events",
+    "update-tool",
+    "summary-tool",
+    "gate",
+    "delivers"
+  ],
+  "tags": [
+    "github",
+    "actions",
+    "ci",
+    "policy",
+    "lint",
+    "checks",
+    "automation",
+    "devops",
+    "qa",
+    "guardrails",
+    "risk-tool",
+    "compliance",
+    "gate-tool",
+    "as-tool",
+    "with-tool",
+    "analytics-events",
+    "update-tool",
+    "summary-tool",
+    "gate",
+    "delivers",
+    "storage",
+    "github-action",
+    "gating",
+    "report"
+  ],
+  "synonyms": {
+    "ci": [
+      "ci-ops",
+      "ci-workflow",
+      "ci-tool"
+    ],
+    "gate": [
+      "gate-ops",
+      "gate-workflow",
+      "gate-tool"
+    ],
+    "delivers": [
+      "delivers-ops",
+      "delivers-workflow",
+      "delivers-tool"
+    ],
+    "storage": [
+      "storage-ops",
+      "storage-workflow",
+      "storage-tool"
+    ],
+    "github_action": [
+      "githubaction-ops",
+      "githubaction-workflow",
+      "githubaction-tool"
+    ],
+    "gating": [
+      "gating-ops",
+      "gating-workflow",
+      "gating-tool"
+    ],
+    "report": [
+      "report-ops",
+      "report-workflow",
+      "report-tool"
+    ],
+    "with": [
+      "with-ops",
+      "with-workflow",
+      "with-tool"
+    ],
+    "automation": [
+      "orchestration",
+      "autopilot",
+      "streamlining"
+    ],
+    "workflow": [
+      "pipeline",
+      "runbook",
+      "process"
+    ]
+  }
+}
